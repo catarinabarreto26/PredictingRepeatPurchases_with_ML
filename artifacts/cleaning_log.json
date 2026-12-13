@@ -1,0 +1,68 @@
+[
+  {
+    "Order":1,
+    "Columns":"All features",
+    "Action":"Drop 65 rows",
+    "Reason":"These rows contain only customer_id and the target"
+  },
+  {
+    "Order":2,
+    "Columns":"clientes.csv",
+    "Action":"Left join on customer_id",
+    "Reason":"Customer attributes are stored in a separate table"
+  },
+  {
+    "Order":3,
+    "Columns":"prior_mean_purchase_value, spend_365d",
+    "Action":"1e9 set to NaN",
+    "Reason":"Invalid amount"
+  },
+  {
+    "Order":4,
+    "Columns":"days_since_previous_purchase, prior_mean_gap_days, prior_mean_purchase_value",
+    "Action":"Impossible negative values set to NaN",
+    "Reason":"Days and an average value can't be negative"
+  },
+  {
+    "Order":5,
+    "Columns":"spend_365d",
+    "Action":"Negative spend_365d set to NaN",
+    "Reason":"The 365-day spend can't be lower than the 180-day spend"
+  },
+  {
+    "Order":6,
+    "Columns":"prior_mean_purchase_value and spend_365d",
+    "Action":"Inconsistent values set to NaN",
+    "Reason":"Mean outside [min, max] and 365-day spend above the total spend"
+  },
+  {
+    "Order":7,
+    "Columns":"prior_mean_purchase_value",
+    "Action":"Recalculated as prior_total_spend \/ prior_purchase_count in every row with at least one prior purchase",
+    "Reason":"A mean is total\/count, so recalculating gives the exact value instead of an estimate"
+  },
+  {
+    "Order":8,
+    "Columns":"prior_* history variables",
+    "Action":"structural NaN set to 0 + flags is_new_customer, has_one_prior_purchase",
+    "Reason":"Some statistics can't be computed for customers with 0, 1 or 2 prior purchases"
+  },
+  {
+    "Order":9,
+    "Columns":"island",
+    "Action":"NaN set to 'No island'; any island set to 'Island'",
+    "Reason":"Structural missing value explained by commercial_region"
+  },
+  {
+    "Order":10,
+    "Columns":"invoice_count_current_purchase, country_or_region, customer_since_year",
+    "Action":"'1'\/'2+'; 'CT10'\/'Other'; year as text",
+    "Reason":"Groupings decided in the EDA"
+  },
+  {
+    "Order":11,
+    "Columns":"country_or_region, customer_id",
+    "Action":"Drop columns",
+    "Reason":"Replaced by country_group and identifier"
+  }
+]

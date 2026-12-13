@@ -1,0 +1,67 @@
+{
+  "name": "knn",
+  "model": "KNeighborsClassifier(n_neighbors=121, p=3)",
+  "threshold": 0.48,
+  "folds": [
+    {
+      "Fold": 1,
+      "Train F1": 0.6783625731,
+      "F1 (threshold 0.5)": 0.7731788079,
+      "F1 (chosen threshold)": 0.775974026,
+      "Precision": 0.6988304094,
+      "Recall": 0.8722627737,
+      "Balanced accuracy": 0.6304934047,
+      "ROC-AUC": 0.7397983495,
+      "Predicted positive rate": 0.7728813559,
+      "Floor F1": 0.76482903
+    },
+    {
+      "Fold": 2,
+      "Train F1": 0.7169811321,
+      "F1 (threshold 0.5)": 0.7448015123,
+      "F1 (chosen threshold)": 0.7462686567,
+      "Precision": 0.6644518272,
+      "Recall": 0.8510638298,
+      "Balanced accuracy": 0.6821584209,
+      "ROC-AUC": 0.7882466034,
+      "Predicted positive rate": 0.6802259887,
+      "Floor F1": 0.6937269373
+    },
+    {
+      "Fold": 3,
+      "Train F1": 0.723894463,
+      "F1 (threshold 0.5)": 0.7279480037,
+      "F1 (chosen threshold)": 0.7290909091,
+      "Precision": 0.6913793103,
+      "Recall": 0.7711538462,
+      "Balanced accuracy": 0.6403714436,
+      "ROC-AUC": 0.7252687039,
+      "Predicted positive rate": 0.6553672316,
+      "Floor F1": 0.7402135231
+    },
+    {
+      "Fold": 4,
+      "Train F1": 0.7258644537,
+      "F1 (threshold 0.5)": 0.7438370847,
+      "F1 (chosen threshold)": 0.7426778243,
+      "Precision": 0.71,
+      "Recall": 0.7785087719,
+      "Balanced accuracy": 0.720256717,
+      "ROC-AUC": 0.7996615957,
+      "Predicted positive rate": 0.5649717514,
+      "Floor F1": 0.6800894855
+    },
+    {
+      "Fold": 5,
+      "Train F1": 0.7302416721,
+      "F1 (threshold 0.5)": 0.7168610817,
+      "F1 (chosen threshold)": 0.7221644121,
+      "Precision": 0.6790606654,
+      "Recall": 0.7711111111,
+      "Balanced accuracy": 0.6970498084,
+      "ROC-AUC": 0.776183908,
+      "Predicted positive rate": 0.5774011299,
+      "Floor F1": 0.6741573034
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "name": "logistic_regression",
+  "model": "LogisticRegression(max_iter=2000, random_state=42)",
+  "threshold": 0.5,
+  "folds": [
+    {
+      "Fold": 1,
+      "Train F1": 0.6970588235,
+      "F1 (threshold 0.5)": 0.7653679654,
+      "F1 (chosen threshold)": 0.7653679654,
+      "Precision": 0.7281713344,
+      "Recall": 0.8065693431,
+      "Balanced accuracy": 0.6584775499,
+      "ROC-AUC": 0.7460254716,
+      "Predicted positive rate": 0.6858757062,
+      "Floor F1": 0.76482903
+    },
+    {
+      "Fold": 2,
+      "Train F1": 0.7317073171,
+      "F1 (threshold 0.5)": 0.759082218,
+      "F1 (chosen threshold)": 0.759082218,
+      "Precision": 0.6892361111,
+      "Recall": 0.8446808511,
+      "Balanced accuracy": 0.7066777749,
+      "ROC-AUC": 0.7981004871,
+      "Predicted positive rate": 0.6508474576,
+      "Floor F1": 0.6937269373
+    },
+    {
+      "Fold": 3,
+      "Train F1": 0.7290640394,
+      "F1 (threshold 0.5)": 0.7279620853,
+      "F1 (chosen threshold)": 0.7279620853,
+      "Precision": 0.7177570093,
+      "Recall": 0.7384615385,
+      "Balanced accuracy": 0.6623814542,
+      "ROC-AUC": 0.7300869336,
+      "Predicted positive rate": 0.604519774,
+      "Floor F1": 0.7402135231
+    },
+    {
+      "Fold": 4,
+      "Train F1": 0.7337375965,
+      "F1 (threshold 0.5)": 0.7459807074,
+      "F1 (chosen threshold)": 0.7459807074,
+      "Precision": 0.7295597484,
+      "Recall": 0.7631578947,
+      "Balanced accuracy": 0.731229297,
+      "ROC-AUC": 0.8031555433,
+      "Predicted positive rate": 0.5389830508,
+      "Floor F1": 0.6800894855
+    },
+    {
+      "Fold": 5,
+      "Train F1": 0.7393446134,
+      "F1 (threshold 0.5)": 0.7150595883,
+      "F1 (chosen threshold)": 0.7150595883,
+      "Precision": 0.6976744186,
+      "Recall": 0.7333333333,
+      "Balanced accuracy": 0.7022988506,
+      "ROC-AUC": 0.7733435504,
+      "Predicted positive rate": 0.5344632768,
+      "Floor F1": 0.6741573034
+    }
+  ]
+}

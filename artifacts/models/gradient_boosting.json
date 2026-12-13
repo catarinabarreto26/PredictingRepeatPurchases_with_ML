@@ -1,0 +1,67 @@
+{
+  "name": "gradient_boosting",
+  "model": "GradientBoostingClassifier(learning_rate=0.03, max_depth=2, n_estimators=20,\n                           random_state=42, subsample=0.5)",
+  "threshold": 0.5,
+  "folds": [
+    {
+      "Fold": 1,
+      "Train F1": 0.730878187,
+      "F1 (threshold 0.5)": 0.7674023769,
+      "F1 (chosen threshold)": 0.7674023769,
+      "Precision": 0.7174603175,
+      "Recall": 0.8248175182,
+      "Balanced accuracy": 0.6483138036,
+      "ROC-AUC": 0.7509638502,
+      "Predicted positive rate": 0.7118644068,
+      "Floor F1": 0.76482903
+    },
+    {
+      "Fold": 2,
+      "Train F1": 0.7471022129,
+      "F1 (threshold 0.5)": 0.7437275986,
+      "F1 (chosen threshold)": 0.7437275986,
+      "Precision": 0.6424148607,
+      "Recall": 0.8829787234,
+      "Balanced accuracy": 0.6631761087,
+      "ROC-AUC": 0.7927146885,
+      "Predicted positive rate": 0.7299435028,
+      "Floor F1": 0.6937269373
+    },
+    {
+      "Fold": 3,
+      "Train F1": 0.7369527145,
+      "F1 (threshold 0.5)": 0.7423043096,
+      "F1 (chosen threshold)": 0.7423043096,
+      "Precision": 0.6839546191,
+      "Recall": 0.8115384615,
+      "Balanced accuracy": 0.6386459431,
+      "ROC-AUC": 0.7417386723,
+      "Predicted positive rate": 0.6971751412,
+      "Floor F1": 0.7402135231
+    },
+    {
+      "Fold": 4,
+      "Train F1": 0.7286364854,
+      "F1 (threshold 0.5)": 0.7469635628,
+      "F1 (chosen threshold)": 0.7469635628,
+      "Precision": 0.6936090226,
+      "Recall": 0.8092105263,
+      "Balanced accuracy": 0.7146285732,
+      "ROC-AUC": 0.8125562303,
+      "Predicted positive rate": 0.6011299435,
+      "Floor F1": 0.6800894855
+    },
+    {
+      "Fold": 5,
+      "Train F1": 0.7331805874,
+      "F1 (threshold 0.5)": 0.723628692,
+      "F1 (chosen threshold)": 0.723628692,
+      "Precision": 0.6887550201,
+      "Recall": 0.7622222222,
+      "Balanced accuracy": 0.7029501916,
+      "ROC-AUC": 0.7877777778,
+      "Predicted positive rate": 0.5627118644,
+      "Floor F1": 0.6741573034
+    }
+  ]
+}

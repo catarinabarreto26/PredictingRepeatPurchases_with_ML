@@ -1,0 +1,67 @@
+{
+  "name": "decision_tree",
+  "model": "DecisionTreeClassifier(ccp_alpha=np.float64(0.0004188066994083653),\n                       min_samples_leaf=128, random_state=42)",
+  "threshold": 0.5,
+  "folds": [
+    {
+      "Fold": 1,
+      "Train F1": 0.6422893482,
+      "F1 (threshold 0.5)": 0.7388888889,
+      "F1 (chosen threshold)": 0.7388888889,
+      "Precision": 0.75,
+      "Recall": 0.7281021898,
+      "Balanced accuracy": 0.666721718,
+      "ROC-AUC": 0.684858888,
+      "Predicted positive rate": 0.6011299435,
+      "Floor F1": 0.76482903
+    },
+    {
+      "Fold": 2,
+      "Train F1": 0.7421875,
+      "F1 (threshold 0.5)": 0.7397769517,
+      "F1 (chosen threshold)": 0.7397769517,
+      "Precision": 0.6567656766,
+      "Recall": 0.8468085106,
+      "Balanced accuracy": 0.6728018457,
+      "ROC-AUC": 0.769015637,
+      "Predicted positive rate": 0.6847457627,
+      "Floor F1": 0.6937269373
+    },
+    {
+      "Fold": 3,
+      "Train F1": 0.733924612,
+      "F1 (threshold 0.5)": 0.7320143885,
+      "F1 (chosen threshold)": 0.7320143885,
+      "Precision": 0.6875,
+      "Recall": 0.7826923077,
+      "Balanced accuracy": 0.6379214963,
+      "ROC-AUC": 0.7186275026,
+      "Predicted positive rate": 0.6689265537,
+      "Floor F1": 0.7402135231
+    },
+    {
+      "Fold": 4,
+      "Train F1": 0.7319243604,
+      "F1 (threshold 0.5)": 0.753164557,
+      "F1 (chosen threshold)": 0.753164557,
+      "Precision": 0.7256097561,
+      "Recall": 0.7828947368,
+      "Balanced accuracy": 0.7341047111,
+      "ROC-AUC": 0.8167888398,
+      "Predicted positive rate": 0.5559322034,
+      "Floor F1": 0.6800894855
+    },
+    {
+      "Fold": 5,
+      "Train F1": 0.7383543753,
+      "F1 (threshold 0.5)": 0.7164835165,
+      "F1 (chosen threshold)": 0.7164835165,
+      "Precision": 0.7086956522,
+      "Recall": 0.7244444444,
+      "Balanced accuracy": 0.7081992337,
+      "ROC-AUC": 0.7727509579,
+      "Predicted positive rate": 0.5197740113,
+      "Floor F1": 0.6741573034
+    }
+  ]
+}

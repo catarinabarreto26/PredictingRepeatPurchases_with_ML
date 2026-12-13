@@ -1,0 +1,67 @@
+{
+  "name": "random_forest",
+  "model": "RandomForestClassifier(criterion='entropy', max_depth=3, max_features=7,\n                       min_samples_leaf=64, n_estimators=33, random_state=42)",
+  "threshold": 0.42,
+  "folds": [
+    {
+      "Fold": 1,
+      "Train F1": 0.72436751,
+      "F1 (threshold 0.5)": 0.7795744681,
+      "F1 (chosen threshold)": 0.7711797308,
+      "Precision": 0.6811188811,
+      "Recall": 0.8886861314,
+      "Balanced accuracy": 0.6060641339,
+      "ROC-AUC": 0.7618856809,
+      "Predicted positive rate": 0.8079096045,
+      "Floor F1": 0.76482903
+    },
+    {
+      "Fold": 2,
+      "Train F1": 0.7541493776,
+      "F1 (threshold 0.5)": 0.7470588235,
+      "F1 (chosen threshold)": 0.7375886525,
+      "Precision": 0.632218845,
+      "Recall": 0.885106383,
+      "Balanced accuracy": 0.6509869264,
+      "ROC-AUC": 0.79267111,
+      "Predicted positive rate": 0.7435028249,
+      "Floor F1": 0.6937269373
+    },
+    {
+      "Fold": 3,
+      "Train F1": 0.744137931,
+      "F1 (threshold 0.5)": 0.7316141356,
+      "F1 (chosen threshold)": 0.748921484,
+      "Precision": 0.6791862285,
+      "Recall": 0.8346153846,
+      "Balanced accuracy": 0.6364857745,
+      "ROC-AUC": 0.7459773446,
+      "Predicted positive rate": 0.7220338983,
+      "Floor F1": 0.7402135231
+    },
+    {
+      "Fold": 4,
+      "Train F1": 0.7375669472,
+      "F1 (threshold 0.5)": 0.7524536532,
+      "F1 (chosen threshold)": 0.7485714286,
+      "Precision": 0.6616161616,
+      "Recall": 0.8618421053,
+      "Balanced accuracy": 0.6966553184,
+      "ROC-AUC": 0.8134942543,
+      "Predicted positive rate": 0.6711864407,
+      "Floor F1": 0.6800894855
+    },
+    {
+      "Fold": 5,
+      "Train F1": 0.7408759124,
+      "F1 (threshold 0.5)": 0.716553288,
+      "F1 (chosen threshold)": 0.724609375,
+      "Precision": 0.6463414634,
+      "Recall": 0.8244444444,
+      "Balanced accuracy": 0.6788888889,
+      "ROC-AUC": 0.7885006386,
+      "Predicted positive rate": 0.6485875706,
+      "Floor F1": 0.6741573034
+    }
+  ]
+}

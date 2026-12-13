@@ -1,0 +1,14 @@
+{
+  "num_imputer": "median",
+  "cat_imputer": "mode",
+  "missing_flags": false,
+  "transform": "yeo-johnson",
+  "winsor": null,
+  "scaler": "standard",
+  "cat_encoder": "onehot",
+  "ohe_drop": null,
+  "min_frequency": 30,
+  "transport_encoder": "same",
+  "drop_document_series": false,
+  "feature_engineering": true
+}
