@@ -1,5 +1,6 @@
 # PredictingRepeatPurchases_with_ML
 
+```
 ├── 1_EDA_ML_Project.ipynb
 ├── 2_Preprocessing_ML_Project.ipynb
 ├── 3_FeatureSelection_ML_Project.ipynb
@@ -28,3 +29,4 @@
     ├── submission.csv                      # final predictions for Kaggle
     ├── models/                             # final model of each notebook 4.1-4.6 (.joblib) and its threshold (.json)
     └── oof/                                # out-of-fold probabilities of each model
+```
